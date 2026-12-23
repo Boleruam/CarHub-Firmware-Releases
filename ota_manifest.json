@@ -1,5 +1,5 @@
 {
-  "version": "5.0.6",
-  "url": "https://raw.githubusercontent.com/Boleruam/CarHub_Firmware/main/ota_manifest.json",
-  "sha256": "sha256:df353310415719902dbc2effef2b6ba841fe2cd8c25cf4710b90d03389b11db1"
+  "version": "5.0.7",
+  "url": "https://github.com/Boleruam/CarHub-Firmware-Releases/releases/download/v5.0.7/CarHub_v5.0.7.bin",
+  "sha256": "38ec6309531d0cf4299764dee80cfd2f1f514ae400957652fa098bd4510183b1"
 }
